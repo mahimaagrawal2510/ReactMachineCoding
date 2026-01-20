@@ -1,0 +1,15 @@
+.btn{
+    border: 2px solid black;
+    color: black;
+    border-radius: 4px;
+    padding: 8px;
+    background: white;
+}
+.btnWrapper{
+    display: flex;
+    gap: 8px;
+}
+.selected{
+    background: black;
+    color: white;
+}

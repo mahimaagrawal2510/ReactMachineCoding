@@ -1,0 +1,10 @@
+.btn{
+    background: cornflowerblue;
+    color: white;
+    padding: 8px;
+    width: fit-content;
+}
+.sectionWrapper{
+    display: flex;
+    gap: 8px;
+}

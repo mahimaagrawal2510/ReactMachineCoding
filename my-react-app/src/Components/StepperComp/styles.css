@@ -1,0 +1,43 @@
+.circle{
+    border-radius: 50%;
+    background: gray;
+    padding: 4px;
+    width: fit-content;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+.blueCircle{
+    background: blue !important;
+    color: white;
+}
+.sectionWrapper{
+    display: flex;
+    gap: 8px;
+    align-items: center
+}
+.formDataWrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 8px
+}
+.btnWrapper{
+    display: flex;
+    gap: 8px;
+}
+.btn{
+    background-color: cornflowerblue;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 8px
+}
+/* .pageWrapper{
+    display: flex;
+    justify-content: space-between;
+} */
+.verticalLine{
+    width: 2px;
+    height: 32px;
+    background-color: gray;
+    margin-left: 10px
+}
